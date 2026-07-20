@@ -1,0 +1,106 @@
+.edit-post-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f5f7fb;
+}
+
+.edit-post-card {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.edit-post-card h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.edit-post-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.edit-post-card input,
+.edit-post-card textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.edit-post-card input:focus,
+.edit-post-card textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.2);
+}
+
+.edit-post-card textarea {
+  resize: vertical;
+  min-height: 220px;
+}
+
+.edit-preview-image {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.edit-post-card button {
+  padding: 14px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.edit-post-card button:hover {
+  background: #1d4ed8;
+}
+
+.edit-post-card button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .edit-post-container {
+    padding: 20px 15px;
+  }
+
+  .edit-post-card {
+    padding: 20px;
+  }
+
+  .edit-post-card h2 {
+    font-size: 24px;
+  }
+
+  .edit-post-card input,
+  .edit-post-card textarea,
+  .edit-post-card button {
+    font-size: 15px;
+  }
+
+  .edit-preview-image {
+    max-height: 220px;
+  }
+}
